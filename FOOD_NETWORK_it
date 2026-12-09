@@ -4,4 +4,4 @@
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-ara",NAME="Arabic Audio",LANGUAGE="ara",DEFAULT=YES,AUTOSELECT=YES,URI="https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index__5.m3u8"
 
 #EXT-X-STREAM-INF:BANDWIDTH=2428800,RESOLUTION=960x540,CODECS="avc1.42E01E,mp4a.40.2",AUDIO="audio-ara"
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index__4.m3u8
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index__3.m3u8
