@@ -1,8 +1,0 @@
-#EXTM3U
-#EXT-X-VERSION:3
-
-#EXT-X-STREAM-INF:BANDWIDTH=1750000,AVERAGE-BANDWIDTH=1500000,RESOLUTION=1280x720,CODECS="avc1.42E01E,mp4a.40.2"
-http://nk.team-tx.st:80/play/live.php?mac=00:1A:79:B6:C1:6D&stream=1330450&extension=ts&play_token=s61hg62WTG
-
-
-
